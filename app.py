@@ -465,7 +465,7 @@ pair_messages = {(1, 1): "同じ目標を見据える者同士の関係です。
 def get_pair_message(nA, nB): return pair_messages.get(norm_pair(nA, nB), default_message)
 
 # ========= Streamlit UI =========
-st.title("MIYAMU式ソウルナンバー×相性診断)
+st.title("MIYAMU式ソウルナンバー×相性診断")
 st.markdown("ソウルナンバー（円環＋両親生年月日＋太陽星座（エレメント／モード）の3層から相性を算出")
 
 st.header(" 男性の情報")
